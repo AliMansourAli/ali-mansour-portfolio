@@ -1,0 +1,230 @@
+@font-face {
+    font-family: 'Hacen Tunisia';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Hacen Tunisia'), url('../fonts/Hacen Tunisia.ttf') format('truetype');
+}
+
+#animation_container,
+#_preload_div_ {
+    position: absolute;
+    margin: auto;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+#animation_container {
+    width: 100%;
+}
+
+#_preload_div_ {
+    padding-top: 100px;
+}
+
+img {
+    display: none;
+}
+
+._preload_div_loader {
+    display: inline !important;
+}
+
+#loaderPercentage {
+    font-family: Adobe Arabic;
+    font-size: 30pt;
+    color: #00204e;
+    font-weight: bold;
+}
+
+#myAudio {
+    visibility: hidden;
+}
+
+#inputDiv {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    visibility: hidden;
+}
+
+#tbNumbers {
+    left: 40%;
+    position: absolute;
+    top: 39%;
+    width: 20%;
+    font-size: 35px;
+    font-family: "Hacen Tunisia";
+    color: #E84548;
+    overflow-wrap: break-word;
+    border-radius: 15px;
+    text-align: center;
+    pointer-events: auto;
+}
+
+#noteDiv {
+    direction: rtl;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url("../custom images/bg.png");
+    background-size: cover;
+    visibility: hidden;
+}
+
+#noteText {
+    position: absolute;
+    top: 25.4%;
+    height: 41.2%;
+    left: 15%;
+    width: 68.8%;
+    resize: none;
+    text-align: right;
+    border: none;
+    color: #333333;
+    font-size: 25px;
+    background: none;
+}
+
+#noteText:focus {
+    outline: none !important;
+    border: none;
+    box-shadow: none;
+}
+
+#buttons {
+    display: inline-flex;
+    position: absolute;
+    /* left: 35%; */
+    top: 68.5%;
+    margin: 0 calc(50% - 220px);
+}
+
+#saveBtn {
+    display: block;
+    width: 200px;
+    height: 47.4px;
+    cursor: pointer;
+    margin-left: 40px;
+}
+
+#saveBtn:hover {
+    content: url("../custom images/save2.png");
+}
+
+#closeBtn {
+    display: block;
+    width: 200px;
+    height: 47.4px;
+    cursor: pointer;
+}
+
+#closeBtn:hover {
+    content: url("../custom images/close2.png");
+}
+
+#fullScreenDiv {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    /*pointer-events: none;*/
+    visibility: hidden;
+    display: table;
+}
+
+#fullScreenDiv div {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#fullScreenBtn {
+    display: block;
+    cursor: pointer;
+    pointer-events: auto;
+    margin-left: 35%;
+    width: 30%;
+}
+
+@media (max-width: 1200px) and (min-width: 992px) {
+    #buttons {
+        margin: 0 calc(50% - 200px);
+    }
+    #saveBtn {
+        width: 180px;
+        height: 43.2px;
+        margin-left: 40px;
+    }
+    #closeBtn {
+        width: 180px;
+        height: 43.2px;
+    }
+}
+
+@media (max-width: 992px) and (min-width: 768px) {
+    #tbNumbers {
+        font-size: 25px;
+    }
+    #buttons {
+        margin: 0 calc(50% - 165px);
+        top: 68.25%;
+    }
+    #saveBtn {
+        width: 145px;
+        height: 34.8px;
+        margin-left: 40px;
+    }
+    #closeBtn {
+        width: 145px;
+        height: 34.8px;
+    }
+    #noteText {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    #tbNumbers {
+        font-size: 20px;
+    }
+    #buttons {
+        margin: 0 calc(50% - 105px);
+        top: 68.1%;
+    }
+    #saveBtn {
+        width: 95px;
+        height: 22.8px;
+        margin-left: 20px;
+    }
+    #closeBtn {
+        width: 95px;
+        height: 22.8px;
+    }
+    #noteText {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    #tbNumbers {
+        font-size: 15px;
+    }
+    #buttons {
+        margin: 0 calc(50% - 80px);
+        top: 68.2%;
+    }
+    #saveBtn {
+        width: 70px;
+        height: 16.8px;
+        margin-left: 20px;
+    }
+    #closeBtn {
+        width: 70px;
+        height: 16.8px;
+    }
+    #noteText {
+        font-size: 17px;
+    }
+}
